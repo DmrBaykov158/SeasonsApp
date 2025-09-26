@@ -1,0 +1,13 @@
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="SeasonsApp.AboutPage"
+             Title="О программе">
+
+    <ScrollView Padding="20">
+        <VerticalStackLayout Spacing="10">
+            <Label Text="Разработчик: Байков Д" FontSize="16"/>
+            <Label Text="Практическая работа №4" FontSize="16"/>
+            <Label Text="Задание: По выбранному времени года вывести месяцы этого сезона." FontSize="14" />
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="SeasonsApp.AutoPage"
+             Title="Автоматический расчёт">
+
+    <VerticalStackLayout Padding="20" Spacing="15">
+        <Label Text="Выберите время года:" FontSize="18" />
+
+        <RadioButton Content="Весна" GroupName="Season" CheckedChanged="OnSeasonChanged" />
+        <RadioButton Content="Лето" GroupName="Season" CheckedChanged="OnSeasonChanged" />
+        <RadioButton Content="Осень" GroupName="Season" CheckedChanged="OnSeasonChanged" />
+        <RadioButton Content="Зима" GroupName="Season" CheckedChanged="OnSeasonChanged" />
+
+        <Entry x:Name="ResultEntry" IsReadOnly="True" FontSize="16" BackgroundColor="LightGray" />
+
+        <!-- Кнопка для включения/выключения вкладки "Ручной расчёт" -->
+        <Button x:Name="ToggleManualTabButton" 
+                Text="Включить/Выключить 'Ручной расчёт'" 
+                Clicked="OnToggleManualTabClicked" 
+                BackgroundColor="LightBlue" 
+                TextColor="Black" />
+    </VerticalStackLayout>
+</ContentPage>

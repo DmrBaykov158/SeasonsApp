@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Shell
+    x:Class="SeasonsApp.AppShell"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:local="clr-namespace:SeasonsApp"
+    Shell.FlyoutBehavior="Disabled">
+
+    <TabBar>
+        <!-- Вкладка "Автоматический расчёт" — включена -->
+        <Tab x:Name="AutoTab" Title="Автоматический расчёт" Icon="dotnet_bot.png">
+            <ShellContent ContentTemplate="{DataTemplate local:AutoPage}" />
+        </Tab>
+
+        <!-- Вкладка "Ручной расчёт" — выключена по умолчанию -->
+        <Tab x:Name="ManualTab" Title="Ручной расчёт" Icon="dotnet_bot.png" IsEnabled="False">
+            <ShellContent ContentTemplate="{DataTemplate local:ManualPage}" />
+        </Tab>
+
+        <!-- Вкладка "О программе" -->
+        <Tab x:Name="AboutTab" Title="О программе" Icon="dotnet_bot.png">
+            <ShellContent ContentTemplate="{DataTemplate local:AboutPage}" />
+        </Tab>
+    </TabBar>
+</Shell>

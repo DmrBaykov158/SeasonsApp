@@ -1,0 +1,15 @@
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="SeasonsApp.ManualPage"
+             Title="Ручной расчет">
+
+    <VerticalStackLayout Padding="20" Spacing="15">
+        <Label Text="Выберите время года:" FontSize="18" />
+        <RadioButton x:Name="SpringRb" Content="Весна" GroupName="Season"/>
+        <RadioButton x:Name="SummerRb" Content="Лето" GroupName="Season"/>
+        <RadioButton x:Name="AutumnRb" Content="Осень" GroupName="Season"/>
+        <RadioButton x:Name="WinterRb" Content="Зима" GroupName="Season"/>
+        <Button Text="Рассчитать" Clicked="OnCalculateClicked" />
+        <Entry x:Name="ResultEntry" IsReadOnly="True" FontSize="16" BackgroundColor="LightGray"/>
+    </VerticalStackLayout>
+</ContentPage>
